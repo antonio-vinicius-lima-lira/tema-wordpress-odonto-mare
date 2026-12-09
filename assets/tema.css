@@ -1,0 +1,77 @@
+/* Ajustes que o theme.json não cobre */
+.om-card {
+	transition: box-shadow 0.2s ease;
+}
+.om-card:hover {
+	box-shadow: 0 14px 30px -18px rgba(11, 85, 99, 0.45);
+}
+.om-icone img {
+	width: 48px;
+	height: 48px;
+}
+.om-faq details {
+	border-bottom: 1px solid var(--wp--preset--color--borda);
+	padding: 1.1rem 0;
+}
+.om-faq summary {
+	cursor: pointer;
+	font-weight: 700;
+	font-size: 1.08rem;
+}
+.om-faq details p {
+	margin-top: 0.6rem;
+}
+.om-whats {
+	position: fixed;
+	right: 18px;
+	bottom: 18px;
+	z-index: 50;
+	margin: 0 !important;
+}
+.om-whats .wp-block-button__link {
+	box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.45);
+}
+@media (prefers-reduced-motion: reduce) {
+	.om-card { transition: none; }
+}
+.om-iniciais {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 64px;
+	height: 64px;
+	border-radius: 50%;
+	background: var(--wp--preset--color--mare);
+}
+.wp-block-button.is-style-outline > .wp-block-button__link {
+	background: transparent;
+	color: var(--wp--preset--color--mare);
+	border: 2px solid currentColor;
+}
+.wp-block-button.is-style-outline > .wp-block-button__link:hover {
+	color: var(--wp--preset--color--coral);
+}
+.has-mare-escuro-background-color .wp-block-button.is-style-outline > .wp-block-button__link {
+	color: var(--wp--preset--color--branco);
+}
+header.wp-block-template-part {
+	position: sticky;
+	top: 0;
+	z-index: 40;
+	border-bottom: 1px solid var(--wp--preset--color--borda);
+}
+.admin-bar header.wp-block-template-part {
+	top: 32px;
+}
+html {
+	scroll-behavior: smooth;
+}
+:where(section[id]) {
+	scroll-margin-top: 80px;
+}
+
+/* Seções de largura total coladas umas nas outras */
+.wp-site-blocks > * + *,
+main.wp-block-group > * + * {
+	margin-block-start: 0;
+}
