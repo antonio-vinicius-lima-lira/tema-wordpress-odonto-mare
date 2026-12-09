@@ -1,0 +1,226 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"layout": {
+			"contentSize": "760px",
+			"wideSize": "1160px"
+		},
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"palette": [
+				{
+					"slug": "mare",
+					"color": "#0B5563",
+					"name": "Azul maré"
+				},
+				{
+					"slug": "mare-escuro",
+					"color": "#073B45",
+					"name": "Azul maré escuro"
+				},
+				{
+					"slug": "menta",
+					"color": "#E3F2EF",
+					"name": "Menta"
+				},
+				{
+					"slug": "coral",
+					"color": "#E4574C",
+					"name": "Coral"
+				},
+				{
+					"slug": "coral-escuro",
+					"color": "#C2423A",
+					"name": "Coral escuro"
+				},
+				{
+					"slug": "branco",
+					"color": "#FFFFFF",
+					"name": "Branco"
+				},
+				{
+					"slug": "fundo",
+					"color": "#F6FAF9",
+					"name": "Fundo"
+				},
+				{
+					"slug": "texto",
+					"color": "#17282C",
+					"name": "Texto"
+				},
+				{
+					"slug": "texto-suave",
+					"color": "#52666B",
+					"name": "Texto suave"
+				},
+				{
+					"slug": "borda",
+					"color": "#D5E5E2",
+					"name": "Borda"
+				}
+			]
+		},
+		"typography": {
+			"fluid": true,
+			"defaultFontSizes": false,
+			"fontFamilies": [
+				{
+					"slug": "sans",
+					"name": "Sem serifa",
+					"fontFamily": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+				}
+			],
+			"fontSizes": [
+				{
+					"slug": "pequeno",
+					"size": "0.9rem",
+					"name": "Pequeno"
+				},
+				{
+					"slug": "medio",
+					"size": "1.0625rem",
+					"name": "Médio"
+				},
+				{
+					"slug": "grande",
+					"size": "1.35rem",
+					"name": "Grande",
+					"fluid": {
+						"min": "1.2rem",
+						"max": "1.35rem"
+					}
+				},
+				{
+					"slug": "titulo",
+					"size": "2.4rem",
+					"name": "Título",
+					"fluid": {
+						"min": "1.8rem",
+						"max": "2.4rem"
+					}
+				},
+				{
+					"slug": "destaque",
+					"size": "3.6rem",
+					"name": "Destaque",
+					"fluid": {
+						"min": "2.4rem",
+						"max": "3.6rem"
+					}
+				}
+			]
+		},
+		"spacing": {
+			"units": [
+				"px",
+				"rem",
+				"%",
+				"vw"
+			]
+		},
+		"useRootPaddingAwareAlignments": true
+	},
+	"styles": {
+		"color": {
+			"background": "var:preset|color|fundo",
+			"text": "var:preset|color|texto"
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|sans",
+			"fontSize": "var:preset|font-size|medio",
+			"lineHeight": "1.65"
+		},
+		"spacing": {
+			"blockGap": "1.2rem",
+			"padding": {
+				"left": "20px",
+				"right": "20px"
+			}
+		},
+		"elements": {
+			"link": {
+				"color": {
+					"text": "var:preset|color|mare"
+				},
+				":hover": {
+					"color": {
+						"text": "var:preset|color|coral"
+					}
+				}
+			},
+			"heading": {
+				"color": {
+					"text": "var:preset|color|mare-escuro"
+				},
+				"typography": {
+					"fontWeight": "800",
+					"lineHeight": "1.12",
+					"letterSpacing": "-0.015em"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "var:preset|font-size|destaque"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "var:preset|font-size|titulo"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "var:preset|font-size|grande"
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var:preset|color|coral",
+					"text": "var:preset|color|branco"
+				},
+				"border": {
+					"radius": "999px"
+				},
+				"typography": {
+					"fontWeight": "700"
+				},
+				"spacing": {
+					"padding": {
+						"top": "0.85rem",
+						"bottom": "0.85rem",
+						"left": "1.5rem",
+						"right": "1.5rem"
+					}
+				},
+				":hover": {
+					"color": {
+						"background": "var:preset|color|coral-escuro"
+					}
+				}
+			}
+		},
+		"blocks": {
+			"core/navigation": {
+				"typography": {
+					"fontWeight": "600",
+					"fontSize": "var:preset|font-size|pequeno"
+				}
+			}
+		}
+	},
+	"templateParts": [
+		{
+			"name": "header",
+			"title": "Cabeçalho",
+			"area": "header"
+		},
+		{
+			"name": "footer",
+			"title": "Rodapé",
+			"area": "footer"
+		}
+	]
+}
